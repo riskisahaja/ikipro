@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Kamu ❤️</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-hearts" id="floatingHearts"></div>
+
+  <div class="music-btn" id="musicBtn" onclick="toggleMusic()">
+    <i class="fas fa-music" id="musicIcon"></i>
+  </div>
+  <div id="youtubePlayer"></div>
+
+  <section id="hero">
+    <div class="container hero-content">
+      <div class="hero-image">
+        <div class="hero-img-wrapper">
+          <img src="profile.jpg?v=3" alt="Foto" />
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Untukmu,</p>
+        <h1 class="hero-name">Sayangku ❤️</h1>
+        <p class="hero-desc">
+          Setiap detik bersamamu adalah anugerah. 
+          Kamu adalah alasan aku tersenyum setiap hari.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="showMessage()">
+            <i class="fas fa-heart"></i> Baca Pesan
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="message" class="hidden">
+    <div class="container">
+      <h2 class="section-title">Pesan untukmu ❤️</h2>
+      <div class="love-letter">
+        <p>
+          Sayangku,
+        </p>
+        <p>
+          Aku tidak pernah menyangka akan menemukan seseorang yang begitu istimewa 
+          seperti dirimu. Setiap hari bersamamu terasa seperti mimpi yang indah.
+        </p>
+        <p>
+          Senyummu adalah cahaya dalam hariku, tawamu adalah musik terindah 
+          yang pernah kudengar. Kamu membuat dunia ini terasa lebih berwarna.
+        </p>
+        <p>
+          Terima kasih telah menjadi dirimu yang luar biasa. 
+          Aku mencintaimu, hari ini, esok, dan selamanya.
+        </p>
+        <p class="love-sign">Dengan cinta, ❤️</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <h2 class="section-title">Kenangan Kita</h2>
+      <p class="section-sub">Setiap momen bersamamu adalah harta yang tak ternilai</p>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-photo">
+          <img src="gallery1.jpg?v=1" alt="Pertemuan pertama" />
+          <p>Pertemuan pertama</p>
+        </div>
+        <div class="gallery-item gallery-photo">
+          <img src="gallery3.jpg?v=1" alt="Momen terindah" />
+          <p>Momen terindah</p>
+        </div>
+        <div class="gallery-item gallery-photo">
+          <img src="gallery2.png?v=1" alt="Bersama selamanya" />
+          <p>Bersama selamanya</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reasons">
+    <div class="container">
+      <h2 class="section-title">Kenapa Aku Mencintaimu</h2>
+      <div class="reasons-grid">
+        <div class="reason-card reason-photo">
+          <img src="reason1.jpg?v=2" alt="Senyummu" />
+          <h3>Senyummu</h3>
+          <p>Membuat hariku lebih cerah</p>
+        </div>
+        <div class="reason-card reason-photo">
+          <img src="reason2.jpg?v=1" alt="Tawamu" />
+          <h3>Tawamu</h3>
+          <p>Musik terindah di dunia</p>
+        </div>
+        <div class="reason-card reason-photo">
+          <img src="reason1.jpg?v=2" alt="Ketulusanmu" />
+          <h3>Ketulusanmu</h3>
+          <p>Membuatku merasa berharga</p>
+        </div>
+        <div class="reason-card reason-photo">
+          <img src="reason2.jpg?v=1" alt="Cahayamu" />
+          <h3>Cahayamu</h3>
+          <p>Menerangi jalan hidupku</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="countdown">
+    <div class="container">
+      <h2 class="section-title">Selamanya Bersamamu</h2>
+      <div class="countdown-content">
+        <i class="fas fa-infinity"></i>
+        <p>Aku akan mencintaimu sampai kapanpun</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Dibuat dengan <i class="fas fa-heart" style="color: #ff4757;"></i> untuk kamu</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

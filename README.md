@@ -1,0 +1,2 @@
+# ikipro
+ini code biasa
